@@ -10,7 +10,7 @@ grp = GUI.Group.new("group", {x=2,y=2}, {h=23,w=26}, colors.gray)
 | label | String | `"button"` |
 | pos | Table | `{x=1, y=2}` |
 | size | Table | `{h=2, w=10}` |
-| color | Table | `{idle=colors.green, active=colors.lime}`
+| color | Number | `colors.gray`
 
 
 ## Members functions
