@@ -1,6 +1,6 @@
 # GUI API Documentation
 
-- Installation
+- [Installation](https://github.com/grcpils/cc-gui_api/wiki/Installation)
 - First GUI
 - Buttons
 - Groups
