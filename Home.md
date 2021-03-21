@@ -1,7 +1,7 @@
 # GUI API Documentation
 
 - [Installation](https://github.com/grcpils/cc-gui_api/wiki/Installation)
-- First GUI
+- [First GUI](https://github.com/grcpils/cc-gui_api/wiki/First-GUI)
 - Buttons
 - Groups
 - Progress
