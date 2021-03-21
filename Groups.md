@@ -8,8 +8,8 @@ grp = GUI.Group.new("group", {x=2,y=2}, {h=23,w=26}, colors.gray)
 | argument | type | usage |
 | --- | --- | --- |
 | label | String | `"button"` |
-| pos | Table | `{x=1, y=2}` |
-| size | Table | `{h=2, w=10}` |
+| pos | Table | `{x=1,y=2}` |
+| size | Table | `{h=2,w=10}` |
 | color | Number | `colors.gray`
 
 
