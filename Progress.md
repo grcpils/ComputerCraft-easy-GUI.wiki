@@ -20,3 +20,9 @@ prg = GUI.Progress.new("Battery", "horizontal", 100, {x=8,y=4}, {h=2,w=36}, colo
 
 | function | arguments | description |
 | --- | --- | --- |
+| `setValeu(value)` | value = Number | Set a new value |
+| `getValue()` | None | Get actual value |
+| `setMax(value)` | value = Number | Set a new maximum value |
+| `getMax()` | None | Get actual Maximum value |
+| `viewLabel(bool)` | `true` or `false` | Set if you see or not the label |
+| `setColor(color)` | color = Number | Set a new fill color | 
